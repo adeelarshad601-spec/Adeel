@@ -99,20 +99,11 @@ Features:
 
 ---
 
-## 📈 GitHub Stats
-
-![Adeel's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mradeel47&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mradeel47&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=mradeel47&theme=tokyonight)
-
----
-
 ## 🌐 Connect With Me
 
 - 📧 **Email:** adeelarshad601@gmail.com
 - 💼 **LinkedIn:** https://linkedin.com/in/mradeel47
+- 🌍 **Portfolio:** https://mradeel.vercel.app
 - 📍 Faisalabad, Pakistan
 
 ---
